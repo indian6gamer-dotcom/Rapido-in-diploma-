@@ -1,0 +1,6 @@
+{
+  "name": "Rapido in Diploma",
+  "description": "An demand rental companion walk application with negotiable bidding pricing, campus vectors maps, active SOS features, and double-sided simulated roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
